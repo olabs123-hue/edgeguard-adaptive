@@ -25,7 +25,7 @@ The failure-scenario test returned 40 HTTP 200 responses from origin B. This est
 
 Latency measurements are **client-observed end-to-end latency** from one shared GitHub-hosted runner, not Worker compute time. The sample is too small and narrow for production SLA, availability or statistical comparison claims. No real users, real backend services, unexpected failures or maximum-throughput load tests were involved. The initial attempt with Python urllib received 403 from the network edge; the verified successful sample used curl, consistent with prior smoke tests.
 
-## CV-safe wording
+## Measurement summary
 
 > Deployed an authenticated Cloudflare Workers reliability prototype and validated **80/80 successful responses** in paced synthetic live tests at **4 req/s**, recording **p99 latency of 186.61 ms (healthy) and 159.67 ms (failure scenario)** from a GitHub Actions client.
 
