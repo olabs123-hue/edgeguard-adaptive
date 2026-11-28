@@ -32,7 +32,7 @@ Individual trial p99 latency (ms):
 - Shared GitHub runner and internet path, nonproduction fixture origins, short workload, no availability/SLA or peak-capacity guarantees.
 - The overall success count 240/240 covers 120 healthy-scenario and 120 synthetic-failure-scenario requests; it is not a statement about real-world origin failure recovery.
 
-## CV-safe bullet
+## Measurement summary
 
 > Validated 240/240 successful HTTP responses across three live synthetic Cloudflare Workers trials (4 req/s per scenario), recording median trial p99 latencies of 154 ms for healthy routing and 138 ms for the injected-failure scenario.
 
