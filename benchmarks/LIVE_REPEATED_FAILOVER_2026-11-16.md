@@ -36,7 +36,7 @@ The data demonstrates **12 observed same-request retries from synthetic failing 
 
 This was a short synthetic test with a shared GitHub runner, isolate-local routing state, fixed offered rate and controlled origin behavior. It does not establish throughput capacity, production-scale resilience or SLA. Previously documented [three-trial live latency samples](LIVE_THREE_TRIAL_2026-11-16.md) are distinct experiments and should not be combined into a pooled latency distribution.
 
-## CV-safe wording
+## Measurement summary
 
 > Confirmed 12 live A→B retries from synthetic HTTP 503 failures to HTTP 200 responses across 60 controlled requests, with 43 ms median Worker-reported duration for confirmed paired requests (three trials; 2 req/s).
 
